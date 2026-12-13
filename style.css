@@ -1,0 +1,14 @@
+::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:#0B0B0E}::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#AA8220,#D4AF37);border-radius:999px}
+.gold-gradient-text{background:linear-gradient(135deg,#F3E5AB,#D4AF37 50%,#AA8220);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.btn-gold{background:linear-gradient(135deg,#E5C158,#D4AF37 55%,#B58E22);color:#0B0B0E;transition:all .35s}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 30px -6px rgba(212,175,55,.45)}
+.glass-dark{background:rgba(20,20,25,.72);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(212,175,55,.18)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .85s,transform .85s}.reveal.active{opacity:1;transform:none}
+@keyframes slowZoom{to{transform:scale(1.08)}}.hero-zoom{animation:slowZoom 22s ease-in-out infinite alternate}
+.ornate-line{height:1px;background:linear-gradient(90deg,transparent,rgba(212,175,55,.65),transparent)}
+
+/* Hero slideshow */
+.hero-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.5s ease-in-out}
+.hero-slide.active{opacity:.55;animation:slowZoom 12s ease-out forwards}
+.hero-dot{width:9px;height:9px;border-radius:999px;background:rgba(243,229,171,.35);transition:all .3s;border:0;cursor:pointer}
+.hero-dot.active{width:26px;background:#D4AF37}
